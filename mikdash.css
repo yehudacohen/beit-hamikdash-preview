@@ -1,0 +1,72 @@
+/* The reconstruction's own controls, laid over the engine's player page. */
+#mik, #mik * { box-sizing: border-box; }
+#mik { position: fixed; inset: 0; pointer-events: none; z-index: 50; font: 14px/1.45 system-ui, sans-serif; color: #f4efe4; }
+/* The player's page has a .card of its own, for its start screen: undo its width and centring,
+   weakly enough that each panel below can still set its own. */
+:where(#mik) :is(div, aside, section).card { max-width: none; margin: 0; text-align: start; }
+#mik .card { pointer-events: auto; background: rgba(22, 19, 15, 0.86); border: 1px solid rgba(220, 190, 130, 0.32); border-radius: 10px; backdrop-filter: blur(6px); }
+#mik select, #mik input, #mik button { font: inherit; color: inherit; background: #2b251c; border: 1px solid rgba(220, 190, 130, 0.4); border-radius: 6px; padding: 4px 8px; }
+#mik button { cursor: pointer; }
+#mik button[aria-pressed="true"] { background: #8a6a2c; }
+#mik :focus-visible { outline: 2px solid #e8c468; outline-offset: 1px; }
+#mik-bar { position: absolute; top: 10px; left: 10px; width: max-content; max-width: calc(100vw - 20px); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 10px; }
+#mik-bar label { display: flex; flex-direction: column; font-size: 11px; opacity: 0.85; gap: 2px; }
+#mik-bar select { max-width: 250px; }
+#mik-readings summary { cursor: pointer; align-self: flex-end; color: #e0c48a; padding: 0 4px; }
+#mik-readings[open] { flex-basis: 100%; }
+#mik-readings > div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; width: min(1100px, calc(100vw - 42px)); }
+#mik-modes { display: flex; gap: 4px; align-self: flex-end; }
+#mik-focus { position: absolute; left: 50%; top: calc(50% + 22px); transform: translateX(-50%); padding: 6px 14px; white-space: nowrap; }
+#mik-focus.at-pointer { transform: none; pointer-events: none; }
+#mik-help { position: absolute; right: 10px; bottom: 10px; padding: 10px 12px; }
+#mik-help th { text-align: start; font-weight: 600; color: #e0c48a; padding: 1px 12px 1px 0; white-space: nowrap; }
+#mik-help td { padding: 1px 0; }
+#mik-help button { margin-top: 8px; }
+#mik-help a { color: #e0c48a; margin-inline-start: 12px; }
+#mik [hidden] { display: none !important; }
+#mik-note { position: absolute; top: 74px; left: 50%; transform: translateX(-50%); max-width: min(560px, calc(100vw - 20px)); margin: 0; padding: 6px 12px; font-size: 13px; text-align: center; z-index: 2; }
+#mik-note button { margin-inline-start: 6px; padding: 0 7px; }
+#mik-keys { align-self: flex-end; min-width: 30px; }
+/* the pointer stays free: a hand to drag the view with */
+#view { cursor: grab; }
+#view.dragging { cursor: grabbing; }
+#input-mode { display: none !important; }
+#mik-service { position: absolute; left: 10px; bottom: 10px; width: min(540px, calc(100vw - 20px)); padding: 8px 10px; }
+#mik-service .row { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+#mik-service select:first-of-type { flex: 1 1 90px; min-width: 0; }
+#mik-service .text { max-height: 30vh; overflow: auto; margin-top: 6px; }
+#mik-service p { margin: 4px 0; }
+#mik-service .name { font-size: 15px; }
+#mik-service .he { unicode-bidi: isolate; }
+#mik-service summary { cursor: pointer; color: #e0c48a; }
+#mik-service a { color: #f0cd7c; }
+#mik-service blockquote { margin: 4px 0 8px; padding: 0 10px; border-inline-start: 2px solid rgba(220, 190, 130, 0.5); }
+#mik-service blockquote.he { direction: rtl; }
+#mik-bar .row { display: flex; gap: 4px; align-items: center; }
+#mik-panel { position: absolute; top: 96px; right: 10px; bottom: 10px; width: min(420px, calc(100vw - 20px)); overflow: auto; padding: 14px 16px; }
+#mik-panel h2 { margin: 0; font-size: 20px; }
+#mik-panel h3 { margin: 16px 0 6px; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: #e0c48a; }
+#mik-panel table { width: 100%; border-collapse: collapse; }
+#mik-panel td { border-top: 1px solid rgba(220, 190, 130, 0.18); padding: 5px 4px; vertical-align: top; }
+#mik-panel a { color: #f0cd7c; }
+#mik-panel .he { direction: rtl; unicode-bidi: isolate; font-size: 15px; }
+#mik-panel .tag { display: inline-block; font-size: 11px; border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; opacity: 0.85; }
+#mik-panel .warn { color: #ffb86b; }
+#mik-panel blockquote { margin: 4px 0 8px; padding: 0 10px; border-inline-start: 2px solid rgba(220, 190, 130, 0.5); }
+#mik-close { float: right; }
+#mik-results { position: absolute; top: 96px; left: 10px; max-height: 50vh; overflow: auto; padding: 6px; display: flex; flex-direction: column; gap: 4px; }
+#mik [hidden] { display: none !important; }
+/* On the start screen there is nothing to aim at yet. */
+body:has(#veil:not([hidden])) :is(#mik-focus, #mik-hint) { display: none; }
+@media (max-width: 720px) {
+  #mik-bar label.optional { display: none; }
+  #mik-note { display: none; }
+  #mik-bar select { max-width: calc(100vw - 42px); }
+  #mik-focus { white-space: normal; width: max-content; max-width: calc(100vw - 20px); text-align: center; }
+  #mik-panel { top: 30vh; left: 10px; width: auto; z-index: 1; }
+  #mik-service .text { max-height: 20vh; }
+}
+
+/* Shown on the start screen when the browser can draw nothing. */
+#mik-nogpu { color: #ffd9a0; }
+#veil .card:has(#mik-nogpu) :is(#help, .bar) { display: none; }
