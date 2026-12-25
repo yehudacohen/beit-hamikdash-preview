@@ -39200,11 +39200,41 @@
  ],
  "service": {
   "name": {
-   "he": "תמיד של שחר",
-   "en": "The morning daily offering"
+   "he": "סדר היום במקדש",
+   "en": "A day in the Temple"
   },
   "start": 22,
-  "length": 2216,
+  "length": 3176,
+  "loops": [
+   {
+    "entity": "loop-ambient-0",
+    "hours": [
+     0,
+     24
+    ]
+   },
+   {
+    "entity": "loop-birds-1",
+    "hours": [
+     5.2,
+     18.2
+    ]
+   },
+   {
+    "entity": "loop-fire-2",
+    "hours": [
+     0,
+     24
+    ]
+   },
+   {
+    "entity": "loop-fire-3",
+    "hours": [
+     0,
+     24
+    ]
+   }
+  ],
   "steps": [
    {
     "id": "rise-and-first-lot",
@@ -39428,7 +39458,7 @@
     "narration": "The officer sends someone to look for daybreak. When the eastern sky lights up as far as Hebron, the watcher cries \"Barkai\" and the slaughter may go ahead.",
     "hour": 5.4,
     "t0": 594,
-    "t1": 626,
+    "t1": 612,
     "sources": [
      {
       "ref": "Mishnah Tamid 3:2",
@@ -39448,8 +39478,8 @@
     "narration": "Priests bring ninety-three silver and gold vessels out of the vessel chamber and a lamb out of the lamb chamber. The lamb drinks from a golden cup and is examined again by torchlight, then led to the slaughter area.",
     "note": "The lamb chamber is at the north-west corner of the Beit HaMoked in Tamid 3:3 and the south-west in Middot 1:6. The Talmud explains it as the direction one approaches from: “דאתי מצפון מתחזיא ליה בדרום ודאתי מדרום מתחזיא ליה בצפון”.",
     "hour": 5.6,
-    "t0": 626,
-    "t1": 701,
+    "t0": 612,
+    "t1": 687,
     "sources": [
      {
       "ref": "Mishnah Tamid 3:3",
@@ -39482,8 +39512,8 @@
     "narration": "A priest lets himself in through a small north door, unbolts the great doors of the Heichal from inside and swings them open. Trumpets sound; only now may the lamb be slaughtered.",
     "note": "Sukkah 5:5 does not say which gate the three daily blasts accompany.",
     "hour": 5.8,
-    "t0": 701,
-    "t1": 746,
+    "t0": 687,
+    "t1": 732,
     "sources": [
      {
       "ref": "Mishnah Tamid 3:6",
@@ -39516,8 +39546,8 @@
     "narration": "The lamb is held, not trussed, head south and face west, at a ring north-west of the altar. It is slaughtered, its blood caught in a basin and thrown at two opposite corners of the altar, below the red line.",
     "note": "R. Shimon of Mitzpah has the second throw go west and then south separately (Yoma 15a). The altar's place north to south is a model dispute.",
     "hour": 6,
-    "t0": 746,
-    "t1": 808,
+    "t0": 732,
+    "t1": 794,
     "sources": [
      {
       "ref": "Mishnah Tamid 4:1",
@@ -39550,8 +39580,8 @@
     "narration": "Inside the Heichal one priest scoops the ash off the golden altar into a gold basket. Another stands on a three-step stone before the menorah and cleans five lamps, leaving two burning for later.",
     "note": "Order against the slaughter differs. Tamid tells it before; Abaye's order is golden altar, five lamps, blood, two lamps, incense: “והטבת חמש נרות קודם לדם התמיד”; Rambam has the golden altar cleaned during the slaughter and the lamps after the blood (Temidin 6:2-3). Which lamps count as \"eastern\" depends on how the menorah stood, which was not researched here.",
     "hour": 6.2,
-    "t0": 808,
-    "t1": 865,
+    "t0": 794,
+    "t1": 851,
     "sources": [
      {
       "ref": "Mishnah Tamid 3:9",
@@ -39577,8 +39607,8 @@
     },
     "narration": "The lamb is hung on an iron hook among the short pillars, skinned, and divided on tables in a fixed order. Its innards are washed.",
     "hour": 6.35,
-    "t0": 865,
-    "t1": 905,
+    "t0": 851,
+    "t1": 891,
     "sources": [
      {
       "ref": "Mishnah Tamid 4:2",
@@ -39610,8 +39640,8 @@
     "narration": "Nine priests stand in a row, each holding his share in a set way, walk to the altar and lay everything on the lower half of the ramp. The pieces are salted.",
     "note": "Some texts of Shekalim 8:8 put the Tamid's limbs on the east side of the ramp; Rambam says west.",
     "hour": 6.55,
-    "t0": 905,
-    "t1": 982,
+    "t0": 891,
+    "t1": 968,
     "sources": [
      {
       "ref": "Mishnah Tamid 4:3",
@@ -39636,8 +39666,8 @@
     },
     "narration": "The priests leave the offering waiting on the ramp and go back to the Chamber of Hewn Stone to pray: a blessing, the Ten Commandments, the Shema and three more blessings.",
     "hour": 6.75,
-    "t0": 982,
-    "t1": 1042,
+    "t0": 968,
+    "t1": 1028,
     "sources": [
      {
       "ref": "Mishnah Tamid 5:1",
@@ -39669,8 +39699,8 @@
     },
     "narration": "All who come up to the Temple Mount go in by the right, round, and out by the left. A mourner goes round the other way, so that people ask what has happened to him and comfort him.",
     "hour": 6.75,
-    "t0": 1042,
-    "t1": 1098,
+    "t0": 1028,
+    "t1": 1084,
     "sources": [
      {
       "ref": "Mishnah Middot 2:2",
@@ -39690,8 +39720,8 @@
     "narration": "Only priests who have never offered incense may enter this lot. A last lot picks who takes the limbs up to the fire. Those with no more duties are unrobed by attendants.",
     "note": "R. Eliezer ben Yaakov says whoever carried a limb to the ramp also takes it up.",
     "hour": 6.9,
-    "t0": 1098,
-    "t1": 1129,
+    "t0": 1084,
+    "t1": 1115,
     "sources": [
      {
       "ref": "Mishnah Tamid 5:2",
@@ -39711,8 +39741,8 @@
     "narration": "One priest takes the gold ladle with its heap of incense; another takes coals from the second fire. As they reach the space before the Ulam, the great magrefa is thrown down with a noise that drowns all talk and calls everyone to their places.",
     "note": "The magrefa is either a large shovel-like tool that is thrown, or a many-holed musical instrument: “עשרה נקבים היו בה”.",
     "hour": 7.1,
-    "t0": 1129,
-    "t1": 1222,
+    "t0": 1115,
+    "t1": 1208,
     "sources": [
      {
       "ref": "Mishnah Tamid 5:4",
@@ -39751,8 +39781,8 @@
     "narration": "The court empties between the altar and the Ulam. Coals are spread on the golden altar, and one priest, alone in the Heichal, sprinkles the incense over them and bows while its cloud fills the house.",
     "note": "Whether the last two lamps are trimmed before or after the incense is disputed: “אבא שאול אומר מטיב ואחר כך מקטיר”. Rambam: after (Temidin 6:4).",
     "hour": 7.3,
-    "t0": 1222,
-    "t1": 1331,
+    "t0": 1208,
+    "t1": 1317,
     "sources": [
      {
       "ref": "Mishnah Tamid 6:1",
@@ -39785,8 +39815,8 @@
     "narration": "The priests who served inside stand on the Ulam steps holding their five vessels, and the priests bless the people with hands raised above their heads, saying the Name as written.",
     "note": "R. Yehudah says the High Priest too raises his hands above the plate. Rambam places the carrying of the limbs up to the fire before the blessing.",
     "hour": 7.6,
-    "t0": 1331,
-    "t1": 1414,
+    "t0": 1317,
+    "t1": 1400,
     "sources": [
      {
       "ref": "Mishnah Tamid 7:2",
@@ -39825,8 +39855,8 @@
     },
     "narration": "The chosen priest takes the pieces from the ramp up to the great fire, followed by the flour offering and the griddle cakes. A High Priest lays his hands on each piece before it is thrown, then walks round the altar.",
     "hour": 7.9,
-    "t0": 1414,
-    "t1": 1502,
+    "t0": 1400,
+    "t1": 1487,
     "sources": [
      {
       "ref": "Mishnah Tamid 5:2",
@@ -39853,8 +39883,8 @@
     "narration": "Wine is poured at the altar's south-west corner. The deputy waves cloths, a cymbal clashes and the Levites begin the day's psalm; at each pause the trumpets sound and everyone in the court bows to the ground.",
     "note": "The Mishnah tells this inside the High Priest's account; Rambam applies it every day (Temidin 6:6-7). The reed flute played before the altar on only twelve days a year, so it should not be in an ordinary weekday scene without a reason.",
     "hour": 8.3,
-    "t0": 1502,
-    "t1": 1596,
+    "t0": 1487,
+    "t1": 1581,
     "sources": [
      {
       "ref": "Mishnah Tamid 7:3",
@@ -39902,11 +39932,11 @@
      "he": "קרבנות היום",
      "en": "The day's offerings"
     },
-    "narration": "With the morning offering done, the court opens to everyone's own offerings. People come in with lambs, rams, goats and cattle, and many wait their turn by the north wall.",
+    "narration": "With the morning offering done, the court opens to everyone's own offerings, until the afternoon. People come in with lambs, rams, goats and cattle, and many wait their turn by the north wall.",
     "note": "Nothing was offered before the morning offering (Pesachim 58b). How many came on an ordinary day is not recorded; the number here is chosen to show the work going on, and the whole cycle is much faster than life.",
     "hour": 9,
-    "t0": 1596,
-    "t1": 1686,
+    "t0": 1581,
+    "t1": 1671,
     "sources": [
      {
       "ref": "Leviticus 1:2",
@@ -39937,9 +39967,9 @@
     },
     "narration": "The owner leans both hands and all their weight on the animal's head, and it is slaughtered at once, there. Slaughter need not be done by a priest. A priest catches the blood in a vessel of the service. As they lean they confess: “I have sinned, I have done wrong, I have transgressed, and done such and such; I return in repentance before You, and this is my atonement.” Over a peace offering words of praise are said instead.",
     "note": "Women brought offerings but did not lay hands (Menachot 9:8). The words of the confession are the Rambam's; they are written here and not spoken aloud.",
-    "hour": 9.3,
-    "t0": 1686,
-    "t1": 1746,
+    "hour": 9.9,
+    "t0": 1671,
+    "t1": 1731,
     "sources": [
      {
       "ref": "Mishnah Menachot 9:8",
@@ -39979,9 +40009,9 @@
     },
     "narration": "Priest after priest carries the basin to the altar and dashes the blood against two opposite corners, so that it falls on all four sides.",
     "note": "Shown for burnt and peace offerings. A sin offering's blood goes on the four horns with the finger, and a bird is dealt with at the altar itself; both come later in the day.",
-    "hour": 9.6,
-    "t0": 1746,
-    "t1": 1806,
+    "hour": 10.5,
+    "t0": 1731,
+    "t1": 1791,
     "sources": [
      {
       "ref": "Mishnah Zevachim 5:7",
@@ -40006,9 +40036,9 @@
      "en": "Among the pillars and tables"
     },
     "narration": "Each offering is hung on the iron hooks among the short pillars, skinned and divided, and its innards washed on the tables. A burnt offering's parts go up the ramp to the fire.",
-    "hour": 10,
-    "t0": 1806,
-    "t1": 1836,
+    "hour": 11.1,
+    "t0": 1791,
+    "t1": 1821,
     "sources": [
      {
       "ref": "Mishnah Middot 3:5",
@@ -40027,9 +40057,9 @@
     },
     "narration": "Families bring the wood that fell to them by lot, and the tithe of grain, wine and oil is carried into the storeroom in the outer court, where the Levites receive it.",
     "note": "Nehemiah describes this for the early years of the house; that it went on like this under the Hasmoneans is our assumption, and how it looked is not described.",
-    "hour": 10.2,
-    "t0": 1836,
-    "t1": 1866,
+    "hour": 11.4,
+    "t0": 1821,
+    "t1": 1851,
     "sources": [
      {
       "ref": "Nehemiah 13:12",
@@ -40061,9 +40091,9 @@
     },
     "narration": "In the Court of Israelites people stand, pray and prostrate themselves, while owners of peace offerings, with a priest beside them, wave the breast and thigh in the east, out and back, up and down, and go out to eat their share in the city that day and the next.",
     "note": "The priest's hands go beneath the owner's; here the two stand side by side.",
-    "hour": 10.5,
-    "t0": 1866,
-    "t1": 1902,
+    "hour": 11.7,
+    "t0": 1851,
+    "t1": 1887,
     "sources": [
      {
       "ref": "Mishnah Menachot 5:6",
@@ -40095,9 +40125,9 @@
     },
     "narration": "A sin offering's blood is not dashed. The priest goes up the ramp, turns off along the small ramp to the ledge, and walks round it, putting blood with his finger on each of the four horns: south-east, north-east, north-west, south-west. What is left he pours at the base on the south.",
     "note": "A she-goat stands here for one person's sin offering. Its meat was eaten by priests inside the court that day, which is not shown.",
-    "hour": 10.8,
-    "t0": 1902,
-    "t1": 1974,
+    "hour": 12,
+    "t0": 1887,
+    "t1": 1959,
     "sources": [
      {
       "ref": "Mishnah Zevachim 5:3",
@@ -40123,9 +40153,9 @@
     },
     "narration": "A woman after childbirth waits at the Eastern Gate. A priest takes one of her birds to the south-west corner of the altar, pinches its neck there and sprinkles the blood on the wall below the red line. The other he carries up to the ledge at the south-east, and after pinching it there it goes on the fire.",
     "note": "The salting, the crop cast on the ash heap and the eating of the sin offering are not shown. That her pair is brought at this hour is our staging.",
-    "hour": 11,
-    "t0": 1974,
-    "t1": 2042,
+    "hour": 12.7,
+    "t0": 1959,
+    "t1": 2027,
     "sources": [
      {
       "ref": "Mishnah Sotah 1:5",
@@ -40158,9 +40188,9 @@
     },
     "narration": "Fine flour with oil and frankincense is an offering too, and often a poor man's. The priest brings it to the south-west corner of the altar, takes out a handful and burns that on the fire; the rest is for the priests.",
     "note": "Oil and frankincense are not drawn apart from the flour.",
-    "hour": 11.2,
-    "t0": 2042,
-    "t1": 2157,
+    "hour": 13.4,
+    "t0": 2027,
+    "t1": 2142,
     "sources": [
      {
       "ref": "Leviticus 2:2",
@@ -40172,16 +40202,272 @@
     ]
    },
    {
+    "id": "afternoon-lamb",
+    "name": {
+     "he": "תמיד של בין הערבים",
+     "en": "The afternoon lamb"
+    },
+    "narration": "Eight and a half hours into the day the second lamb of the daily offering is brought out. After it no other offering may be slaughtered, except the Pesach lamb on its day. It is held as in the morning, but now at the north-east of the altar, and its blood is thrown at the same two corners.",
+    "note": "The hours are twelfths of the day from sunrise to sunset, so eight and a half is half past two on a day of twelve even hours. On the eve of Passover it was all earlier. The same priests served as in the morning, by the same lots, except for the incense (Yoma 26a; Mishneh Torah, Daily Offerings 4:8).",
+    "hour": 14.5,
+    "t0": 2142,
+    "t1": 2236,
+    "sources": [
+     {
+      "ref": "Numbers 28:4",
+      "title": "Numbers 28:4",
+      "url": "https://www.sefaria.org/Numbers_28.4",
+      "type": "tanakh"
+     },
+     {
+      "ref": "Mishnah Pesachim 5:1",
+      "title": "Mishnah Pesachim 5:1",
+      "url": "https://www.sefaria.org/Mishnah_Pesachim.5.1",
+      "type": "mishnah",
+      "quote": "תמיד נשחט בשמנה ומחצה. וקרב בתשע ומחצה"
+     },
+     {
+      "ref": "Mishnah Tamid 4:1",
+      "title": "Mishnah Tamid 4:1",
+      "url": "https://www.sefaria.org/Mishnah_Tamid_4.1",
+      "type": "mishnah",
+      "quote": "של בין הערבים היה נשחט על קרן מזרחית צפונית על טבעת שניה"
+     },
+     {
+      "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 1:3",
+      "title": "Rambam, Hilchot Temidin uMusafin 1:3",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Daily_Offerings_and_Additional_Offerings.1.3",
+      "type": "rambam"
+     },
+     {
+      "ref": "Yoma 26a",
+      "title": "Yoma 26a",
+      "url": "https://www.sefaria.org/Yoma.26a",
+      "type": "talmud"
+     }
+    ]
+   },
+   {
+    "id": "afternoon-flaying",
+    "name": {
+     "he": "הפשט וניתוח בין הערבים",
+     "en": "Dividing the afternoon lamb"
+    },
+    "narration": "The lamb is hung among the short pillars, skinned and divided on tables, each cut going to the priest who won it in the morning.",
+    "hour": 15,
+    "t0": 2236,
+    "t1": 2296,
+    "sources": [
+     {
+      "ref": "Mishnah Tamid 4:2",
+      "title": "Mishnah Tamid 4:2",
+      "url": "https://www.sefaria.org/Mishnah_Tamid_4.2",
+      "type": "mishnah"
+     },
+     {
+      "ref": "Mishnah Tamid 4:3",
+      "title": "Mishnah Tamid 4:3",
+      "url": "https://www.sefaria.org/Mishnah_Tamid_4.3",
+      "type": "mishnah"
+     },
+     {
+      "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 6:11",
+      "title": "Rambam, Hilchot Temidin uMusafin 6:11",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Daily_Offerings_and_Additional_Offerings.6.11",
+      "type": "rambam"
+     }
+    ]
+   },
+   {
+    "id": "afternoon-limbs",
+    "name": {
+     "he": "אברי התמיד ושני גזרי עצים",
+     "en": "Eleven priests at the ramp"
+    },
+    "narration": "Nine and a half hours. Nine priests carry the lamb, its flour, the cakes and the wine to the ramp, as in the morning. Behind them come two more who have no part in the morning: each brings a log to add to the fire. A new lot has been drawn for the incense, so that another priest may have it.",
+    "note": "That the limbs were first laid on the ramp in the afternoon too follows the rule that the afternoon service is done as the morning one is (Mishneh Torah, Daily Offerings 6:11).",
+    "hour": 15.5,
+    "t0": 2296,
+    "t1": 2416,
+    "sources": [
+     {
+      "ref": "Mishnah Yoma 2:5",
+      "title": "Mishnah Yoma 2:5",
+      "url": "https://www.sefaria.org/Mishnah_Yoma.2.5",
+      "type": "mishnah",
+      "quote": "בין הערבים באחד עשר. הוא עצמו בתשעה. ושנים בידם שני גזירי עצים"
+     },
+     {
+      "ref": "Mishnah Pesachim 5:1",
+      "title": "Mishnah Pesachim 5:1",
+      "url": "https://www.sefaria.org/Mishnah_Pesachim.5.1",
+      "type": "mishnah",
+      "quote": "וקרב בתשע ומחצה"
+     },
+     {
+      "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 4:8",
+      "title": "Rambam, Hilchot Temidin uMusafin 4:8",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Daily_Offerings_and_Additional_Offerings.4.8",
+      "type": "rambam"
+     }
+    ]
+   },
+   {
+    "id": "afternoon-incense",
+    "name": {
+     "he": "קטורת של בין הערבים",
+     "en": "Incense before evening"
+    },
+    "narration": "When the limbs are on the fire and before the wine is poured, incense is burned on the golden altar for the second time that day. The space between the altar and the porch is cleared again while one priest stands alone inside.",
+    "note": "In the morning it comes between the blood and the limbs. The bow in the court is drawn as in the morning (Tamid 6:3).",
+    "hour": 16,
+    "t0": 2416,
+    "t1": 2534,
+    "sources": [
+     {
+      "ref": "Mishnah Yoma 3:5",
+      "title": "Mishnah Yoma 3:5",
+      "url": "https://www.sefaria.org/Mishnah_Yoma.3.5",
+      "type": "mishnah",
+      "quote": "של בין הערבים בין אברים לנסכים"
+     },
+     {
+      "ref": "Exodus 30:8",
+      "title": "Exodus 30:8",
+      "url": "https://www.sefaria.org/Exodus.30.8",
+      "type": "tanakh"
+     },
+     {
+      "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 4:8",
+      "title": "Rambam, Hilchot Temidin uMusafin 4:8",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Daily_Offerings_and_Additional_Offerings.4.8",
+      "type": "rambam"
+     }
+    ]
+   },
+   {
+    "id": "evening-lamps",
+    "name": {
+     "he": "הדלקת הנרות",
+     "en": "Lighting the menorah"
+    },
+    "narration": "After the incense a priest climbs the three steps before the menorah and lights its lamps, to burn from evening until morning.",
+    "note": "The order is the one stated in Pesachim 58b: incense before lamps. The western lamp is drawn still burning from the morning.",
+    "hour": 16.5,
+    "t0": 2534,
+    "t1": 2612,
+    "sources": [
+     {
+      "ref": "Pesachim 58b",
+      "title": "Pesachim 58b",
+      "url": "https://www.sefaria.org/Pesachim.58b",
+      "type": "talmud",
+      "quote": "קטרת קודמת לנרות"
+     },
+     {
+      "ref": "Exodus 27:21",
+      "title": "Exodus 27:21",
+      "url": "https://www.sefaria.org/Exodus.27.21",
+      "type": "tanakh"
+     },
+     {
+      "ref": "Exodus 30:8",
+      "title": "Exodus 30:8",
+      "url": "https://www.sefaria.org/Exodus.30.8",
+      "type": "tanakh"
+     },
+     {
+      "ref": "Mishnah Menachot 4:4",
+      "title": "Mishnah Menachot 4:4",
+      "url": "https://www.sefaria.org/Mishnah_Menachot.4.4",
+      "type": "mishnah"
+     }
+    ]
+   },
+   {
+    "id": "evening-song",
+    "name": {
+     "he": "נסכים ושיר של בין הערבים",
+     "en": "Wine and the evening song"
+    },
+    "narration": "The wine is poured, the cloths are waved, and the Levites sing the day's psalm a second time. At each pause the trumpets sound and the people bow to the ground: nine blasts for the afternoon offering, as there were nine in the morning.",
+    "note": "That a song went with the afternoon offering is known from the day when the witnesses came late. Its staging is drawn as in the morning.",
+    "hour": 17,
+    "t0": 2612,
+    "t1": 2706,
+    "sources": [
+     {
+      "ref": "Mishnah Sukkah 5:5",
+      "title": "Mishnah Sukkah 5:5",
+      "url": "https://www.sefaria.org/Mishnah_Sukkah_5.5",
+      "type": "mishnah",
+      "quote": "ותשע לתמיד של בין הערבים"
+     },
+     {
+      "ref": "Rosh Hashanah 30b",
+      "title": "Rosh Hashanah 30b",
+      "url": "https://www.sefaria.org/Rosh_Hashanah.30b",
+      "type": "talmud",
+      "quote": "שאמרו שירה של חול עם תמיד של בין הערבים"
+     },
+     {
+      "ref": "Numbers 28:8",
+      "title": "Numbers 28:8",
+      "url": "https://www.sefaria.org/Numbers.28.8",
+      "type": "tanakh"
+     },
+     {
+      "ref": "Mishnah Tamid 7:3",
+      "title": "Mishnah Tamid 7:3",
+      "url": "https://www.sefaria.org/Mishnah_Tamid_7.3",
+      "type": "mishnah"
+     }
+    ]
+   },
+   {
+    "id": "going-home",
+    "name": {
+     "he": "נעילת שערים",
+     "en": "The people go home"
+    },
+    "narration": "The service of the day is over. People leave facing the Sanctuary, stepping back until they are out of the court, and a priest draws the great doors shut. The crier Ben Gever calls the closing of the gates.",
+    "note": "At what hour the gates were closed is not stated in the sources read here.",
+    "hour": 17.5,
+    "t0": 2706,
+    "t1": 2785,
+    "sources": [
+     {
+      "ref": "Mishnah Shekalim 5:1",
+      "title": "Mishnah Shekalim 5:1",
+      "url": "https://www.sefaria.org/Mishnah_Shekalim.5.1",
+      "type": "mishnah",
+      "quote": "בן גבר על נעילת שערים"
+     },
+     {
+      "ref": "Mishneh Torah, The Chosen Temple 7:4",
+      "title": "Mishneh Torah, The Chosen Temple 7:4",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_The_Chosen_Temple_7.4",
+      "type": "rambam"
+     },
+     {
+      "ref": "Yoma 53a",
+      "title": "Yoma 53a",
+      "url": "https://www.sefaria.org/Yoma_53a",
+      "type": "talmud"
+     }
+    ]
+   },
+   {
     "id": "washing",
     "name": {
      "he": "הדחת העזרה",
      "en": "Washing the court"
     },
     "narration": "The priests stop the outlet of the channel that runs through the court, and the water spreads over the marble floor. Then they open it again, and the water goes out to the Kidron, taking the blood with it.",
-    "note": "This washing is described for the eve of Passover (Mishnah Pesachim 5:8, and Rashi there). That the floor was washed after an ordinary morning is our assumption.",
-    "hour": 11.4,
-    "t0": 2157,
-    "t1": 2216,
+    "note": "This washing is described for the eve of Passover (Mishnah Pesachim 5:8, and Rashi there). That the floor was washed at the end of an ordinary day is our assumption.",
+    "hour": 17.7,
+    "t0": 2785,
+    "t1": 2844,
     "sources": [
      {
       "ref": "Mishnah Pesachim 5:8",
@@ -40210,6 +40496,162 @@
       "url": "https://www.sefaria.org/Mishnah_Yoma_5.6",
       "type": "mishnah",
       "quote": "ונמכרין לגננין לזבל"
+     }
+    ]
+   },
+   {
+    "id": "gates-locked",
+    "name": {
+     "he": "נעילה ומפתחות",
+     "en": "The keys under the slab"
+    },
+    "narration": "Nightfall. In the House of the Hearth one priest lifts a marble slab by its ring, takes the keys from the chain beneath it and locks the court from inside, while a Levite sleeps outside. He puts the keys back, lays his garment over the slab and goes to sleep on it. The others have changed into their own clothes and lie down round the fire, the elders on the stone ledges and the young priests on the floor.",
+    "note": "How many slept here is not recorded. The slab is drawn shut throughout.",
+    "hour": 18.3,
+    "t0": 2844,
+    "t1": 2948,
+    "sources": [
+     {
+      "ref": "Mishnah Middot 1:9",
+      "title": "Mishnah Middot 1:9",
+      "url": "https://www.sefaria.org/Mishnah_Middot_1.9",
+      "type": "mishnah",
+      "quote": "נתן כסותו עליה ישן לו"
+     },
+     {
+      "ref": "Mishnah Middot 1:9",
+      "title": "Mishnah Middot 1:9",
+      "url": "https://www.sefaria.org/Mishnah_Middot_1.9",
+      "type": "mishnah",
+      "quote": "הגביה את הטבלא בטבעת. ונטל את המפתחות מן השלשלת ונעל הכהן מבפנים ובן לוי ישן לו מבחוץ"
+     },
+     {
+      "ref": "Mishnah Middot 1:8",
+      "title": "Mishnah Middot 1:8",
+      "url": "https://www.sefaria.org/Mishnah_Middot_1.8",
+      "type": "mishnah",
+      "quote": "וזקני בית אב ישנים שם. ומפתחות העזרה בידם. ופרחי כהונה. איש כסתו בארץ"
+     },
+     {
+      "ref": "Mishnah Tamid 1:1",
+      "title": "Mishnah Tamid 1:1",
+      "url": "https://www.sefaria.org/Mishnah_Tamid_1.1",
+      "type": "mishnah",
+      "quote": "לא היו ישנים בבגדי קדש"
+     }
+    ]
+   },
+   {
+    "id": "night-watch",
+    "name": {
+     "he": "משמרות הלילה",
+     "en": "The watch by night"
+    },
+    "narration": "Guards stand through the night in twenty-four places: priests in three, two of them upper rooms and the third the House of the Hearth, and Levites in twenty-one, at the gates and corners of the Mount and of the court. The officer of the Temple Mount goes round every post with torches burning before him. A guard who does not stand and greet him with “Peace be upon you” is known to be asleep, and is struck, and his clothes may be burned.",
+    "note": "Only part of the officer's round is shown. Which five of the court's seven gates the Levites guarded is not said here; the two with priests above them are left out.",
+    "hour": 19.5,
+    "t0": 2948,
+    "t1": 3010,
+    "sources": [
+     {
+      "ref": "Mishnah Middot 1:1",
+      "title": "Mishnah Middot 1:1",
+      "url": "https://www.sefaria.org/Mishnah_Middot_1.1",
+      "type": "mishnah",
+      "quote": "בשלשה מקומות הכהנים שומרים בבית המקדש. בבית אבטינס. ובבית הניצוץ. ובבית המוקד. והלוים בעשרים ואחד מקום"
+     },
+     {
+      "ref": "Mishnah Middot 1:2",
+      "title": "Mishnah Middot 1:2",
+      "url": "https://www.sefaria.org/Mishnah_Middot.1.2",
+      "type": "mishnah",
+      "quote": "איש הר הבית. היה מחזר על כל משמר ומשמר. ואבוקות דולקין לפניו"
+     },
+     {
+      "ref": "Mishnah Middot 1:5",
+      "title": "Mishnah Middot 1:5",
+      "url": "https://www.sefaria.org/Mishnah_Middot_1.5",
+      "type": "mishnah"
+     },
+     {
+      "ref": "Mishneh Torah, The Chosen Temple 8:10",
+      "title": "Rambam, Hilchot Beit HaBechirah 8:10",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_The_Chosen_Temple.8.10",
+      "type": "rambam"
+     }
+    ]
+   },
+   {
+    "id": "altar-by-night",
+    "name": {
+     "he": "הקטרת אברים וחלבים בלילה",
+     "en": "The fire through the night"
+    },
+    "narration": "Whatever was offered by day may burn all night. The limbs and fats that the fire has not yet finished are turned on the altar, and the fire on it is never let go out. The Sages set midnight as the limit, to keep people from transgressing, though the law allows until dawn.",
+    "note": "How many priests stayed up with the fire is not recorded.",
+    "hour": 22,
+    "t0": 3010,
+    "t1": 3116,
+    "sources": [
+     {
+      "ref": "Leviticus 6:2",
+      "title": "Leviticus 6:2",
+      "url": "https://www.sefaria.org/Leviticus.6.2",
+      "type": "tanakh"
+     },
+     {
+      "ref": "Leviticus 6:6",
+      "title": "Leviticus 6:6",
+      "url": "https://www.sefaria.org/Leviticus.6.6",
+      "type": "tanakh"
+     },
+     {
+      "ref": "Mishnah Berakhot 1:1",
+      "title": "Mishnah Berakhot 1:1",
+      "url": "https://www.sefaria.org/Mishnah_Berakhot.1.1",
+      "type": "mishnah",
+      "quote": "הקטר חלבים ואברים מצותן עד שיעלה עמוד השחר"
+     },
+     {
+      "ref": "Mishnah Megillah 2:6",
+      "title": "Mishnah Megillah 2:6",
+      "url": "https://www.sefaria.org/Mishnah_Megillah.2.6",
+      "type": "mishnah",
+      "quote": "כל הלילה כשר לקצירת העומר. ולהקטר חלבים ואיברים"
+     }
+    ]
+   },
+   {
+    "id": "asleep",
+    "name": {
+     "he": "בית המוקד בלילה",
+     "en": "Asleep round the hearth"
+    },
+    "narration": "The court is dark except for the altar. In the House of the Hearth the priests of the day's family sleep round the fire, with their sacred garments folded under their heads and their own clothes over them. A few stay awake by it. Before the cock crows the officer will knock, and it all begins again.",
+    "note": "The folded garments and the covers are not drawn. That some stayed awake is an assumption.",
+    "hour": 25,
+    "t0": 3116,
+    "t1": 3176,
+    "sources": [
+     {
+      "ref": "Mishnah Tamid 1:1",
+      "title": "Mishnah Tamid 1:1",
+      "url": "https://www.sefaria.org/Mishnah_Tamid_1.1",
+      "type": "mishnah",
+      "quote": "אלא פושטין ומקפלין ומניחים אותן תחת ראשיהן ומתכסין בכסות עצמן"
+     },
+     {
+      "ref": "Mishnah Tamid 1:1",
+      "title": "Mishnah Tamid 1:1",
+      "url": "https://www.sefaria.org/Mishnah_Tamid_1.1",
+      "type": "mishnah",
+      "quote": "ופרחי כהונה איש כסתו בארץ"
+     },
+     {
+      "ref": "Mishnah Yoma 1:8",
+      "title": "Mishnah Yoma 1:8",
+      "url": "https://www.sefaria.org/Mishnah_Yoma.1.8",
+      "type": "mishnah"
      }
     ]
    }
@@ -79488,7 +79930,7 @@
     "en": "The order of the daily service"
    },
    "summary": {
-    "en": "The morning service of an ordinary weekday, from the rising of the priests before dawn to the song of the Levites, following tractate Tamid. Where each person stood is mostly not recorded."
+    "en": "The service of an ordinary weekday, from the rising of the priests before dawn to the watch by night. The morning follows tractate Tamid; the afternoon and the night are put together from many places. Where each person stood is mostly not recorded."
    },
    "review": "pending",
    "variants": [

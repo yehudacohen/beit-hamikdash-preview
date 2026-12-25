@@ -1,0 +1,365 @@
+{
+  "model": "fish-audio-drama-3-4bit",
+  "clips": {
+    "1.1:0": {
+      "file": "1.1-s0-700c0522ce72.mp3",
+      "duration_s": 48.07,
+      "hash": "700c0522ce72"
+    },
+    "1.4:0": {
+      "file": "1.4-s0-9303544876a7.mp3",
+      "duration_s": 46.78,
+      "hash": "9303544876a7"
+    },
+    "1.12:0": {
+      "file": "1.12-s0-bb8c43202f7b.mp3",
+      "duration_s": 55.36,
+      "hash": "bb8c43202f7b"
+    },
+    "2.1:0": {
+      "file": "2.1-s0-f2e54c2e5282.mp3",
+      "duration_s": 38.2,
+      "hash": "f2e54c2e5282"
+    },
+    "2.3:0": {
+      "file": "2.3-s0-dba186745f6b.mp3",
+      "duration_s": 38.2,
+      "hash": "dba186745f6b"
+    },
+    "3.1:0": {
+      "file": "3.1-s0-49654b56ab7f.mp3",
+      "duration_s": 50.21,
+      "hash": "49654b56ab7f"
+    },
+    "3.7:0": {
+      "file": "3.7-s0-5268635e1db7.mp3",
+      "duration_s": 41.63,
+      "hash": "5268635e1db7"
+    },
+    "3.11:0": {
+      "file": "3.11-s0-84470f2da2bb.mp3",
+      "duration_s": 52.36,
+      "hash": "84470f2da2bb"
+    },
+    "3.12:0": {
+      "file": "3.12-s0-7df4aa827447.mp3",
+      "duration_s": 64.38,
+      "hash": "7df4aa827447"
+    },
+    "4.2:0": {
+      "file": "4.2-s0-ddb30e5036d7.mp3",
+      "duration_s": 51.93,
+      "hash": "ddb30e5036d7"
+    },
+    "4.7:0": {
+      "file": "4.7-s0-2961c953e982.mp3",
+      "duration_s": 48.93,
+      "hash": "2961c953e982"
+    },
+    "7.4:0": {
+      "file": "7.4-s0-e0c82bc0e9e7.mp3",
+      "duration_s": 30.9,
+      "hash": "e0c82bc0e9e7"
+    },
+    "7.4:1": {
+      "file": "7.4-s1-a703b846e42f.mp3",
+      "duration_s": 22.75,
+      "hash": "a703b846e42f"
+    },
+    "4.1:0": {
+      "file": "4.1-s0-b16565d95a6a.mp3",
+      "duration_s": 32.19,
+      "hash": "b16565d95a6a"
+    },
+    "4.3:0": {
+      "file": "4.3-s0-0ea7565a9d81.mp3",
+      "duration_s": 48.5,
+      "hash": "0ea7565a9d81"
+    },
+    "4.4:0": {
+      "file": "4.4-s0-42edf470cdfa.mp3",
+      "duration_s": 44.64,
+      "hash": "42edf470cdfa"
+    },
+    "4.5:0": {
+      "file": "4.5-s0-2fb9aea73c0f.mp3",
+      "duration_s": 36.91,
+      "hash": "2fb9aea73c0f"
+    },
+    "4.5:1": {
+      "file": "4.5-s1-8be8dcbf881f.mp3",
+      "duration_s": 15.45,
+      "hash": "8be8dcbf881f"
+    },
+    "4.6:0": {
+      "file": "4.6-s0-37a7e5a5af7e.mp3",
+      "duration_s": 42.49,
+      "hash": "37a7e5a5af7e"
+    },
+    "4.8:0": {
+      "file": "4.8-s0-f2e61ffac854.mp3",
+      "duration_s": 60.94,
+      "hash": "f2e61ffac854"
+    },
+    "4.9:0": {
+      "file": "4.9-s0-118b0a7e5509.mp3",
+      "duration_s": 25.32,
+      "hash": "118b0a7e5509"
+    },
+    "4.9:1": {
+      "file": "4.9-s1-d82f899c5b14.mp3",
+      "duration_s": 22.75,
+      "hash": "d82f899c5b14"
+    },
+    "4.10:0": {
+      "file": "4.10-s0-f0db4fa64eef.mp3",
+      "duration_s": 31.76,
+      "hash": "f0db4fa64eef"
+    },
+    "4.11:0": {
+      "file": "4.11-s0-bceeb21f2c4d.mp3",
+      "duration_s": 13.3,
+      "hash": "bceeb21f2c4d"
+    },
+    "4.11:1": {
+      "file": "4.11-s1-4d4348bdf2e9.mp3",
+      "duration_s": 23.18,
+      "hash": "4d4348bdf2e9"
+    },
+    "4.12:0": {
+      "file": "4.12-s0-ee59b1855b1e.mp3",
+      "duration_s": 36.91,
+      "hash": "ee59b1855b1e"
+    },
+    "4.12:1": {
+      "file": "4.12-s1-fcc1ffb79cfc.mp3",
+      "duration_s": 17.6,
+      "hash": "fcc1ffb79cfc"
+    },
+    "1.2:0": {
+      "file": "1.2-s0-68c2174428c2.mp3",
+      "duration_s": 29.61,
+      "hash": "68c2174428c2"
+    },
+    "1.3:0": {
+      "file": "1.3-s0-8ead36856c11.mp3",
+      "duration_s": 33.48,
+      "hash": "8ead36856c11"
+    },
+    "1.5:0": {
+      "file": "1.5-s0-53e8a78d56db.mp3",
+      "duration_s": 26.18,
+      "hash": "53e8a78d56db"
+    },
+    "1.6:0": {
+      "file": "1.6-s0-da94bc31ba11.mp3",
+      "duration_s": 32.19,
+      "hash": "da94bc31ba11"
+    },
+    "1.7:0": {
+      "file": "1.7-s0-9e6001d42d02.mp3",
+      "duration_s": 26.18,
+      "hash": "9e6001d42d02"
+    },
+    "1.8:0": {
+      "file": "1.8-s0-76cf143e7a2a.mp3",
+      "duration_s": 29.61,
+      "hash": "76cf143e7a2a"
+    },
+    "1.9:0": {
+      "file": "1.9-s0-0ac06131eba7.mp3",
+      "duration_s": 23.61,
+      "hash": "0ac06131eba7"
+    },
+    "1.10:0": {
+      "file": "1.10-s0-d9f4abbbc045.mp3",
+      "duration_s": 37.34,
+      "hash": "d9f4abbbc045"
+    },
+    "1.11:0": {
+      "file": "1.11-s0-a36078723954.mp3",
+      "duration_s": 27.9,
+      "hash": "a36078723954"
+    },
+    "1.13:0": {
+      "file": "1.13-s0-6325ae72d5c4.mp3",
+      "duration_s": 17.6,
+      "hash": "6325ae72d5c4"
+    },
+    "1.14:0": {
+      "file": "1.14-s0-0e26b1d3ad51.mp3",
+      "duration_s": 32.19,
+      "hash": "0e26b1d3ad51"
+    },
+    "1.15:0": {
+      "file": "1.15-s0-23b80036448c.mp3",
+      "duration_s": 21.89,
+      "hash": "23b80036448c"
+    },
+    "1.16:0": {
+      "file": "1.16-s0-490849067886.mp3",
+      "duration_s": 58.37,
+      "hash": "490849067886"
+    },
+    "2.2:0": {
+      "file": "2.2-s0-f03cc938cb06.mp3",
+      "duration_s": 51.5,
+      "hash": "f03cc938cb06"
+    },
+    "2.4:0": {
+      "file": "2.4-s0-2b2946654719.mp3",
+      "duration_s": 36.05,
+      "hash": "2b2946654719"
+    },
+    "2.5:0": {
+      "file": "2.5-s0-25fff74847a5.mp3",
+      "duration_s": 37.77,
+      "hash": "25fff74847a5"
+    },
+    "2.6:0": {
+      "file": "2.6-s0-7315b027aee3.mp3",
+      "duration_s": 38.2,
+      "hash": "7315b027aee3"
+    },
+    "3.2:0": {
+      "file": "3.2-s0-ef17d1a33414.mp3",
+      "duration_s": 49.79,
+      "hash": "ef17d1a33414"
+    },
+    "3.3:0": {
+      "file": "3.3-s0-f8cb5575ad66.mp3",
+      "duration_s": 29.61,
+      "hash": "f8cb5575ad66"
+    },
+    "3.4:0": {
+      "file": "3.4-s0-53ed2c1cc968.mp3",
+      "duration_s": 51.07,
+      "hash": "53ed2c1cc968"
+    },
+    "3.5:0": {
+      "file": "3.5-s0-db37ef215d5a.mp3",
+      "duration_s": 23.61,
+      "hash": "db37ef215d5a"
+    },
+    "3.6:0": {
+      "file": "3.6-s0-2740f68c52c8.mp3",
+      "duration_s": 39.91,
+      "hash": "2740f68c52c8"
+    },
+    "3.8:0": {
+      "file": "3.8-s0-ddce50b30511.mp3",
+      "duration_s": 59.23,
+      "hash": "ddce50b30511"
+    },
+    "3.9:0": {
+      "file": "3.9-s0-89f5d6c9ae28.mp3",
+      "duration_s": 39.06,
+      "hash": "89f5d6c9ae28"
+    },
+    "3.10:0": {
+      "file": "3.10-s0-147a11769ff3.mp3",
+      "duration_s": 43.35,
+      "hash": "147a11769ff3"
+    },
+    "3.13:0": {
+      "file": "3.13-s0-a912390db5c7.mp3",
+      "duration_s": 38.63,
+      "hash": "a912390db5c7"
+    },
+    "3.14:0": {
+      "file": "3.14-s0-c6f3b28e2d73.mp3",
+      "duration_s": 29.61,
+      "hash": "c6f3b28e2d73"
+    },
+    "5.1:0": {
+      "file": "5.1-s0-dc50fa037526.mp3",
+      "duration_s": 36.05,
+      "hash": "dc50fa037526"
+    },
+    "5.2:0": {
+      "file": "5.2-s0-a528c59b63cd.mp3",
+      "duration_s": 57.94,
+      "hash": "a528c59b63cd"
+    },
+    "5.3:0": {
+      "file": "5.3-s0-f5ba84bfff5f.mp3",
+      "duration_s": 69.1,
+      "hash": "f5ba84bfff5f"
+    },
+    "5.4:0": {
+      "file": "5.4-s0-7ab3e3702095.mp3",
+      "duration_s": 51.93,
+      "hash": "7ab3e3702095"
+    },
+    "5.5:0": {
+      "file": "5.5-s0-be0668069e29.mp3",
+      "duration_s": 46.78,
+      "hash": "be0668069e29"
+    },
+    "5.6:0": {
+      "file": "5.6-s0-5b0106357256.mp3",
+      "duration_s": 56.22,
+      "hash": "5b0106357256"
+    },
+    "5.7:0": {
+      "file": "5.7-s0-ba452fc7d88e.mp3",
+      "duration_s": 54.94,
+      "hash": "ba452fc7d88e"
+    },
+    "5.8:0": {
+      "file": "5.8-s0-91176607858c.mp3",
+      "duration_s": 42.92,
+      "hash": "91176607858c"
+    },
+    "5.9:0": {
+      "file": "5.9-s0-cbe070c77d77.mp3",
+      "duration_s": 53.22,
+      "hash": "cbe070c77d77"
+    },
+    "5.10:0": {
+      "file": "5.10-s0-6d344b42d4d5.mp3",
+      "duration_s": 41.63,
+      "hash": "6d344b42d4d5"
+    },
+    "6.1:0": {
+      "file": "6.1-s0-e4857c91f97c.mp3",
+      "duration_s": 55.79,
+      "hash": "e4857c91f97c"
+    },
+    "6.2:0": {
+      "file": "6.2-s0-5809a3e249f8.mp3",
+      "duration_s": 55.36,
+      "hash": "5809a3e249f8"
+    },
+    "7.1:0": {
+      "file": "7.1-s0-cf79756e4349.mp3",
+      "duration_s": 46.35,
+      "hash": "cf79756e4349"
+    },
+    "7.2:0": {
+      "file": "7.2-s0-ca89d7fac4bd.mp3",
+      "duration_s": 27.47,
+      "hash": "ca89d7fac4bd"
+    },
+    "7.3:0": {
+      "file": "7.3-s0-fc82be829726.mp3",
+      "duration_s": 40.34,
+      "hash": "fc82be829726"
+    },
+    "7.5:0": {
+      "file": "7.5-s0-9a2dd3c7186e.mp3",
+      "duration_s": 31.33,
+      "hash": "9a2dd3c7186e"
+    },
+    "7.5:1": {
+      "file": "7.5-s1-616f57340461.mp3",
+      "duration_s": 21.46,
+      "hash": "616f57340461"
+    },
+    "7.6:0": {
+      "file": "7.6-s0-b300cd3c9800.mp3",
+      "duration_s": 45.49,
+      "hash": "b300cd3c9800"
+    }
+  }
+}

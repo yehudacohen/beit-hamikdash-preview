@@ -1,51 +1,133 @@
-/* The reconstruction's own controls, laid over the engine's player page. */
+/* Uncluttered overlay controls laid over the 3D viewport. */
 #mik, #mik * { box-sizing: border-box; }
-#mik { position: fixed; inset: 0; pointer-events: none; z-index: 50; font: 14px/1.45 system-ui, sans-serif; color: #f4efe4; }
-/* The player's page has a .card of its own, for its start screen: undo its width and centring,
-   weakly enough that each panel below can still set its own. */
+#mik { position: fixed; inset: 0; pointer-events: none; z-index: 50; font: 13.5px/1.45 system-ui, -apple-system, sans-serif; color: #f4efe4; }
 :where(#mik) :is(div, aside, section).card { max-width: none; margin: 0; text-align: start; }
-#mik .card { pointer-events: auto; background: rgba(22, 19, 15, 0.86); border: 1px solid rgba(220, 190, 130, 0.32); border-radius: 10px; backdrop-filter: blur(6px); }
-#mik select, #mik input, #mik button { font: inherit; color: inherit; background: #2b251c; border: 1px solid rgba(220, 190, 130, 0.4); border-radius: 6px; padding: 4px 8px; }
-#mik button { cursor: pointer; }
-#mik button[aria-pressed="true"] { background: #8a6a2c; }
+#mik .card { pointer-events: auto; background: rgba(20, 17, 13, 0.84); border: 1px solid rgba(220, 190, 130, 0.28); border-radius: 11px; backdrop-filter: blur(10px); box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35); }
+#mik select, #mik input, #mik button { font: inherit; color: inherit; background: rgba(43, 37, 28, 0.92); border: 1px solid rgba(220, 190, 130, 0.34); border-radius: 7px; padding: 4px 8px; }
+#mik button { cursor: pointer; transition: background 0.15s ease, border-color 0.15s ease; }
+#mik button:hover:not(:disabled) { background: rgba(68, 56, 38, 0.95); border-color: rgba(232, 196, 104, 0.6); }
+#mik button:disabled { opacity: 0.4; cursor: default; }
+#mik button[aria-pressed="true"] { background: #8a6a2c; border-color: #e8c468; }
 #mik :focus-visible { outline: 2px solid #e8c468; outline-offset: 1px; }
-#mik-bar { position: absolute; top: 10px; left: 10px; width: max-content; max-width: calc(100vw - 20px); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 10px; }
-#mik-bar label { display: flex; flex-direction: column; font-size: 11px; opacity: 0.85; gap: 2px; }
-#mik-bar select { max-width: 250px; }
-#mik-readings summary { cursor: pointer; align-self: flex-end; color: #e0c48a; padding: 0 4px; }
-#mik-readings[open] { flex-basis: 100%; }
-#mik-readings > div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; width: min(1100px, calc(100vw - 42px)); }
-#mik-modes { display: flex; gap: 4px; align-self: flex-end; }
-#mik-focus { position: absolute; left: 50%; top: calc(50% + 22px); transform: translateX(-50%); padding: 6px 14px; white-space: nowrap; }
-#mik-focus.at-pointer { transform: none; pointer-events: none; }
-#mik-help { position: absolute; right: 10px; bottom: 10px; padding: 10px 12px; }
-#mik-help th { text-align: start; font-weight: 600; color: #e0c48a; padding: 1px 12px 1px 0; white-space: nowrap; }
-#mik-help td { padding: 1px 0; }
-#mik-help button { margin-top: 8px; }
-#mik-help a { color: #e0c48a; margin-inline-start: 12px; }
 #mik [hidden] { display: none !important; }
-#mik-note { position: absolute; top: 74px; left: 50%; transform: translateX(-50%); max-width: min(560px, calc(100vw - 20px)); margin: 0; padding: 6px 12px; font-size: 13px; text-align: center; z-index: 2; }
-#mik-note button { margin-inline-start: 6px; padding: 0 7px; }
-#mik-keys { align-self: flex-end; min-width: 30px; }
-/* the pointer stays free: a hand to drag the view with */
+
+/* Slim single-row top bar */
+#mik-bar { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 24px); display: flex; flex-wrap: nowrap; gap: 6px; align-items: center; padding: 6px 8px; z-index: 20; }
+#mik-bar > select { max-width: 190px; }
+#mik-bar .bar-sep { width: 1px; height: 20px; background: rgba(220, 190, 130, 0.22); margin: 0 2px; }
+#mik-bar .row { display: flex; gap: 6px; align-items: center; justify-content: space-between; }
+#mik-tour-btn { background: rgba(138, 106, 44, 0.85); border-color: rgba(232, 196, 104, 0.7); color: #fff8e6; font-weight: 600; white-space: nowrap; }
+#mik-tour-btn:hover { background: #9b7325; }
+#mik-mcp { font-size: 10.5px; padding: 2px 7px; border-radius: 999px; border: 1px solid rgba(125, 224, 150, 0.5); color: #9ff0b2; background: rgba(20, 48, 28, 0.72); letter-spacing: 0.04em; }
+
+/* Popover menus anchored cleanly beneath top-bar triggers */
+#mik-bar details.pop { position: relative; }
+#mik-bar details.pop > summary { list-style: none; cursor: pointer; padding: 4px 9px; border-radius: 7px; background: rgba(43, 37, 28, 0.92); border: 1px solid rgba(220, 190, 130, 0.34); white-space: nowrap; user-select: none; }
+#mik-bar details.pop > summary::-webkit-details-marker { display: none; }
+#mik-bar details.pop[open] > summary { background: #6b5222; border-color: #e8c468; }
+#mik-bar .pop-body { position: absolute; top: calc(100% + 8px); right: 0; padding: 10px 12px; z-index: 30; min-width: 220px; }
+#mik-clock-pop .pop-body { left: 0; right: auto; width: 260px; }
+#mik-clock-pop label { display: flex; flex-direction: column; gap: 6px; font-size: 12px; }
+#mik-clock-pop input[type="range"] { width: 100%; accent-color: #e8c468; padding: 0; background: transparent; border: none; }
+#mik-clock-pop .quick-times { display: flex; gap: 4px; margin-top: 8px; }
+#mik-clock-pop .quick-times button { flex: 1; font-size: 11.5px; padding: 3px 4px; }
+.find-pop { width: 280px; display: flex; flex-direction: column; gap: 6px; }
+.find-pop input { width: 100%; }
+#mik-results { max-height: 40vh; overflow: auto; display: flex; flex-direction: column; gap: 4px; }
+#mik-results button { text-align: start; font-size: 12.5px; }
+.readings-pop { width: min(520px, calc(100vw - 32px)); max-height: 62vh; overflow: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+.readings-pop label { display: flex; flex-direction: column; gap: 3px; font-size: 11.5px; color: #e0c48a; }
+.readings-pop select { width: 100%; color: #f4efe4; }
+#mik-modes { display: flex; gap: 4px; }
+#mik-modes button { flex: 1; text-transform: capitalize; }
+
+/* Clean view (H) hides all chrome except a tiny restore pill */
+#mik-unhide { display: none; position: absolute; top: 12px; right: 12px; padding: 5px 10px; font-size: 12px; opacity: 0.72; z-index: 40; }
+#mik-unhide:hover { opacity: 1; }
+body.clean-view #mik > :not(#mik-unhide):not(#mik-focus) { display: none !important; }
+body.clean-view #mik-unhide { display: block; }
+
+/* Subtle auto-fading period toast & pointer focus label */
+#mik-note { position: absolute; top: 62px; left: 50%; transform: translateX(-50%); max-width: min(540px, calc(100vw - 24px)); margin: 0; padding: 6px 12px; font-size: 12.5px; text-align: center; z-index: 10; }
+#mik-note button { margin-inline-start: 6px; padding: 0 6px; }
+#mik-focus { position: absolute; left: 50%; top: calc(50% + 22px); transform: translateX(-50%); padding: 5px 12px; white-space: nowrap; font-size: 13px; }
+#mik-focus.at-pointer { transform: none; pointer-events: none; }
+
+/* Help popover (top-right, never overlaps bottom dock) */
+#mik-help { position: absolute; top: 62px; right: 12px; padding: 12px 14px; z-index: 25; max-width: min(340px, calc(100vw - 24px)); }
+#mik-help th { text-align: start; font-weight: 600; color: #e0c48a; padding: 2px 12px 2px 0; white-space: nowrap; font-size: 12.5px; }
+#mik-help td { padding: 2px 0; font-size: 12.5px; }
+#mik-help .help-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; padding-top: 8px; border-top: 1px solid rgba(220, 190, 130, 0.2); }
+#mik-help a { color: #e0c48a; font-size: 12.5px; margin-inline-start: auto; }
+
+/* Cursor & engine defaults */
 #view { cursor: grab; }
 #view.dragging { cursor: grabbing; }
 #input-mode { display: none !important; }
-#mik-service { position: absolute; left: 10px; bottom: 10px; width: min(540px, calc(100vw - 20px)); padding: 8px 10px; }
+
+/* Unified centered bottom dock (hosts EITHER Daily Service OR Guided Tour — never both) */
+#mik-dock { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); width: min(620px, calc(100vw - 24px)); z-index: 15; transition: left 0.22s ease, transform 0.22s ease; }
+@media (min-width: 980px) and (max-width: 1520px) {
+  #mik.panel-open #mik-dock { left: 14px; transform: none; width: min(560px, calc(100vw - 440px)); }
+}
+
+/* Daily Service inside the unified dock */
+#mik-service { width: 100%; padding: 8px 10px; }
 #mik-service .row { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
-#mik-service select:first-of-type { flex: 1 1 90px; min-width: 0; }
-#mik-service .text { max-height: 30vh; overflow: auto; margin-top: 6px; }
+#mik-service select:first-of-type { flex: 1 1 110px; min-width: 0; }
+#mik-service .text { max-height: 20vh; overflow: auto; margin-top: 6px; font-size: 13px; }
 #mik-service p { margin: 4px 0; }
-#mik-service .name { font-size: 15px; }
+#mik-service .name { font-size: 14px; }
 #mik-service .he { unicode-bidi: isolate; }
-#mik-service summary { cursor: pointer; color: #e0c48a; }
+#mik-service summary { cursor: pointer; color: #e0c48a; font-size: 12.5px; }
 #mik-service a { color: #f0cd7c; }
 #mik-service blockquote { margin: 4px 0 8px; padding: 0 10px; border-inline-start: 2px solid rgba(220, 190, 130, 0.5); }
 #mik-service blockquote.he { direction: rtl; }
-#mik-bar .row { display: flex; gap: 4px; align-items: center; }
-#mik-panel { position: absolute; top: 96px; right: 10px; bottom: 10px; width: min(420px, calc(100vw - 20px)); overflow: auto; padding: 14px 16px; }
-#mik-panel h2 { margin: 0; font-size: 20px; }
-#mik-panel h3 { margin: 16px 0 6px; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: #e0c48a; }
+
+/* Guided Tour media player inside the unified dock */
+#mik-tour { width: 100%; padding: 10px 12px; }
+#mik-tour .row { display: flex; flex-wrap: nowrap; gap: 5px; align-items: center; }
+#mik-tour .tour-top { margin-bottom: 7px; }
+#mik-tour .tour-track { flex: 1 1 160px; min-width: 0; font-size: 12.5px; }
+#mik-tour .tour-stop-select { flex: 1 1 150px; min-width: 0; font-size: 12.5px; }
+#mik-tour .tour-more { position: relative; }
+#mik-tour .tour-more > summary { list-style: none; cursor: pointer; padding: 4px 8px; border-radius: 7px; background: rgba(43, 37, 28, 0.92); border: 1px solid rgba(220, 190, 130, 0.34); user-select: none; }
+#mik-tour .tour-more > summary::-webkit-details-marker { display: none; }
+#mik-tour .tour-more-pop { position: absolute; bottom: calc(100% + 8px); right: 0; padding: 8px; display: flex; flex-direction: column; gap: 5px; min-width: 145px; z-index: 30; }
+#mik-tour .tour-more-pop button { text-align: start; font-size: 12.5px; }
+#mik-tour .tour-timeline { display: flex; gap: 3px; height: 7px; margin-bottom: 8px; align-items: stretch; }
+#mik-tour .tour-seg { flex: 1 1 0; padding: 0; border: none; border-radius: 4px; background: rgba(244, 239, 228, 0.16); overflow: hidden; position: relative; min-width: 6px; }
+#mik-tour .tour-seg.chapter-gap { margin-inline-start: 6px; }
+#mik-tour .tour-seg:hover { background: rgba(244, 239, 228, 0.32); }
+#mik-tour .tour-seg-fill { display: block; height: 100%; width: 0%; background: #d9b15f; transition: width 0.12s linear; }
+#mik-tour .tour-seg.done .tour-seg-fill { background: rgba(217, 177, 95, 0.65); }
+#mik-tour .tour-seg.active { box-shadow: 0 0 0 1px rgba(232, 196, 104, 0.75); }
+#mik-tour .tour-transport { margin-bottom: 7px; }
+#mik-tour .tour-play-btn { min-width: 34px; font-weight: 600; background: #7b5d24; border-color: #e0c48a; }
+#mik-tour .tour-nav-btn { min-width: 32px; }
+#mik-tour .tour-nav-btn.ready-next { background: #9b7325; border-color: #f3d280; color: #fff8e6; font-weight: 600; padding: 4px 10px; animation: mik-pulse 1.8s ease-in-out infinite; }
+@keyframes mik-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(232, 196, 104, 0.55); } 50% { box-shadow: 0 0 0 5px rgba(232, 196, 104, 0); } }
+#mik-tour .tour-seek { flex: 1 1 80px; min-width: 50px; accent-color: #e8c468; padding: 0; background: transparent; border: none; }
+#mik-tour .tour-time { font-size: 11px; font-variant-numeric: tabular-nums; opacity: 0.78; white-space: nowrap; }
+#mik-tour .tour-speed { width: auto; min-width: 54px; font-size: 12px; padding: 3px 6px; text-align: center; }
+#mik-tour .tour-recenter { border-color: #9ff0b2; color: #c4f7cf; font-size: 12px; white-space: nowrap; }
+#mik-tour .tour-head-info { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: space-between; margin-bottom: 3px; }
+#mik-tour .tour-title-wrap { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }
+#mik-tour .tour-title { font-size: 14px; }
+#mik-tour .tour-meta { font-size: 11px; color: #e0c48a; opacity: 0.9; }
+#mik-tour .tour-status { font-size: 11px; padding: 1px 8px; border-radius: 999px; border: 1px solid rgba(220, 190, 130, 0.4); }
+#mik-tour .tour-status.explore { background: rgba(155, 115, 37, 0.38); border-color: #f0cd7c; color: #ffe7a8; }
+#mik-tour .tour-status.freelook { background: rgba(65, 110, 85, 0.35); border-color: #9ff0b2; color: #c4f7cf; }
+#mik-tour .tour-status.moving { opacity: 0.85; }
+#mik-tour .tour-badge { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 999px; border: 1px solid rgba(255, 184, 107, 0.55); color: #ffb86b; margin-bottom: 4px; }
+#mik-tour .tour-caption { margin: 2px 0 0; max-height: 15vh; overflow: auto; line-height: 1.5; font-size: 13.5px; color: rgba(248, 244, 236, 0.95); }
+#mik-tour .tour-basis { margin: 6px 0 0; padding-top: 6px; border-top: 1px solid rgba(220, 190, 130, 0.2); font-size: 12px; opacity: 0.82; }
+#mik-tour.collapsed .tour-body { display: none; }
+
+/* Element inspect drawer (right side, never overlaps top bar or bottom dock) */
+#mik-panel { position: absolute; top: 62px; right: 12px; bottom: 14px; width: min(390px, calc(100vw - 24px)); overflow: auto; padding: 14px 16px; z-index: 16; }
+#mik-panel h2 { margin: 0; font-size: 19px; }
+#mik-panel h3 { margin: 16px 0 6px; font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; color: #e0c48a; }
 #mik-panel table { width: 100%; border-collapse: collapse; }
 #mik-panel td { border-top: 1px solid rgba(220, 190, 130, 0.18); padding: 5px 4px; vertical-align: top; }
 #mik-panel a { color: #f0cd7c; }
@@ -54,17 +136,36 @@
 #mik-panel .warn { color: #ffb86b; }
 #mik-panel blockquote { margin: 4px 0 8px; padding: 0 10px; border-inline-start: 2px solid rgba(220, 190, 130, 0.5); }
 #mik-close { float: right; }
-#mik-results { position: absolute; top: 96px; left: 10px; max-height: 50vh; overflow: auto; padding: 6px; display: flex; flex-direction: column; gap: 4px; }
-#mik [hidden] { display: none !important; }
+
+/* Welcome modal (Yehuda's note on first landing) */
+#mik-welcome { position: fixed; inset: 0; pointer-events: auto; background: rgba(10, 8, 6, 0.58); backdrop-filter: blur(4px); display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 60; }
+#mik-welcome .welcome-card { position: relative; width: min(540px, 100%); max-height: calc(100vh - 40px); overflow: auto; padding: 24px 26px 20px; background: rgba(24, 20, 15, 0.94); border-color: rgba(232, 196, 104, 0.42); }
+#mik-welcome .welcome-close { position: absolute; top: 12px; right: 12px; padding: 2px 8px; }
+#mik-welcome h2 { margin: 0 0 12px; font-size: 21px; color: #f0cd7c; font-weight: 600; letter-spacing: 0.01em; }
+#mik-welcome p { margin: 0 0 11px; line-height: 1.58; font-size: 14.5px; color: rgba(246, 241, 232, 0.94); }
+#mik-welcome .welcome-verse { margin: 14px 0; padding: 12px 16px; border-radius: 8px; background: rgba(232, 196, 104, 0.09); border: 1px solid rgba(232, 196, 104, 0.25); text-align: center; }
+#mik-welcome .welcome-verse .he { direction: rtl; font-size: 20px; line-height: 1.5; color: #f6dc9b; margin-bottom: 4px; }
+#mik-welcome .welcome-verse .verse-en { font-size: 12.5px; opacity: 0.85; font-style: italic; }
+#mik-welcome .welcome-sign { margin-top: 14px; }
+#mik-welcome .welcome-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+#mik-welcome .welcome-primary { flex: 1 1 200px; padding: 9px 14px; background: #9b7325; border-color: #f0cd7c; color: #fff8e6; font-weight: 600; font-size: 14px; }
+#mik-welcome .welcome-primary:hover { background: #b1842b; }
+#mik-welcome .welcome-secondary { flex: 0 1 auto; padding: 9px 14px; font-size: 14px; }
+#mik-welcome .welcome-foot { margin: 14px 0 0; font-size: 11.5px; opacity: 0.65; line-height: 1.4; }
+
 /* On the start screen there is nothing to aim at yet. */
 body:has(#veil:not([hidden])) :is(#mik-focus, #mik-hint) { display: none; }
-@media (max-width: 720px) {
-  #mik-bar label.optional { display: none; }
+
+/* Mobile */
+@media (max-width: 780px) {
+  #mik-bar { left: 10px; right: 10px; transform: none; width: auto; flex-wrap: wrap; }
+  #mik-bar > select { max-width: 44vw; }
+  #mik-bar .bar-sep { display: none; }
   #mik-note { display: none; }
-  #mik-bar select { max-width: calc(100vw - 42px); }
   #mik-focus { white-space: normal; width: max-content; max-width: calc(100vw - 20px); text-align: center; }
-  #mik-panel { top: 30vh; left: 10px; width: auto; z-index: 1; }
-  #mik-service .text { max-height: 20vh; }
+  #mik-panel { top: 26vh; left: 10px; right: 10px; width: auto; z-index: 22; }
+  #mik-dock { left: 10px; right: 10px; transform: none; width: auto; }
+  #mik-tour .tour-top { flex-wrap: wrap; }
 }
 
 /* Shown on the start screen when the browser can draw nothing. */

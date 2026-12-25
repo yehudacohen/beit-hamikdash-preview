@@ -19,6 +19,8 @@ const HELP = [
   ["Shift", "run"],
   ["Space / C", "jump or rise / sink"],
   ["F", "walk, fly, orbit (wheel zooms)"],
+  ["H", "hide / show UI (clean view)"],
+  ["[ / ]", "previous / next tour stop"],
   ["Click", "read about what you point at"],
 ];
 
@@ -34,7 +36,7 @@ function ray(raw, canvas, x, y) {
   return d.map((k) => k / n);
 }
 
-export function controls({ player, edit, root, el, closePanel }) {
+export function controls({ player, edit, root, el, closePanel, onShowWelcome, onToggleClean }) {
   const input = player.input;
   const canvas = document.getElementById("view");
   const control = (value) => edit("Control", "MikControl", value).catch((e) => console.warn("mikdash:", e.message ?? e));
@@ -61,10 +63,12 @@ export function controls({ player, edit, root, el, closePanel }) {
   input.play();
 
   const label = el("div", { id: "mik-focus", class: "card", hidden: true });
-  const help = el("div", { id: "mik-help", class: "card" },
+  const help = el("div", { id: "mik-help", class: "card", hidden: true },
     el("table", {}, ...HELP.map(([keys, what]) => el("tr", {}, el("th", {}, keys), el("td", {}, what)))),
-    el("button", { onclick: () => (help.hidden = true) }, "Got it"),
-    el("a", { href: "credits.html", target: "_blank", rel: "noopener" }, "Sources and credits"));
+    el("div", { class: "help-actions" },
+      el("button", { onclick: () => (help.hidden = true) }, "Got it"),
+      onShowWelcome ? el("button", { onclick: () => { help.hidden = true; onShowWelcome(); } }, "Creator's note") : null,
+      el("a", { href: "credits.html", target: "_blank", rel: "noopener" }, "Sources & credits")));
   root.append(label, help);
 
   // Keys. Those meant for a control of the page are kept from the game.
@@ -81,6 +85,10 @@ export function controls({ player, edit, root, el, closePanel }) {
     if (e.code === "Escape") {
       help.hidden = true;
       closePanel();
+      return e.stopImmediatePropagation();
+    }
+    if (e.code === "KeyH" && onToggleClean) {
+      onToggleClean();
       return e.stopImmediatePropagation();
     }
     if (e.code in TURN || e.code in WALK || e.code.startsWith("Key")) help.hidden = true;

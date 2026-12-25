@@ -33,10 +33,16 @@ export async function periodControls({ el, data, amoris, edit, face, state, scal
   const listed = await fetch(new URL("./periods.json", location.href))
     .then((r) => (r.ok ? r.json() : []))
     .catch(() => []);
-  const note = el("p", { id: "mik-note", class: "card" },
+  const note = el("p", { id: "mik-note", class: "card", hidden: true },
     el("strong", {}, data.period.name.en), " · ", data.period.note, " ",
     el("button", { onclick: () => (note.hidden = true), "aria-label": "Close" }, "×"));
   document.getElementById("mik").append(note);
+  let noteTimer = 0;
+  const flashNote = () => {
+    clearTimeout(noteTimer);
+    note.hidden = false;
+    noteTimer = setTimeout(() => { note.hidden = true; }, 5500);
+  };
 
   const leave = async (id) => {
     const to = listed.find((p) => p.id === id);
@@ -56,9 +62,8 @@ export async function periodControls({ el, data, amoris, edit, face, state, scal
   };
 
   if (listed.length > 1) {
-    bar.prepend(el("label", {}, "Period",
-      el("select", { id: "mik-period", onchange: (ev) => leave(ev.target.value) },
-        ...listed.map((p) => el("option", { value: p.id, selected: p.id === data.period.id }, p.name.en)))));
+    bar.prepend(el("select", { id: "mik-period", "aria-label": "Temple period", title: "Choose Temple period", onchange: (ev) => leave(ev.target.value) },
+      ...listed.map((p) => el("option", { value: p.id, selected: p.id === data.period.id }, p.name.en))));
   }
 
   return {
@@ -68,7 +73,7 @@ export async function periodControls({ el, data, amoris, edit, face, state, scal
       const saved = JSON.parse(sessionStorage.getItem(KEY) || "null");
       if (!saved || !data.anchor) return;
       sessionStorage.removeItem(KEY);
-      note.hidden = false;
+      flashNote();
       if (data.measurements.some((m) => m.id === saved.measurement)) await setMeasurement(saved.measurement);
       const k = scale();
       const [ax, az] = data.anchor[state.layout];

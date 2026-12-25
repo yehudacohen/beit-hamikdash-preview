@@ -4900,7 +4900,7 @@
    -123.36,
    87.84,
    -19.78,
-   -0.58,
+   -0.1,
    -52.8,
    148.8
   ],
@@ -8811,11 +8811,41 @@
  ],
  "service": {
   "name": {
-   "he": "עבודת הבקר בבית שלמה",
-   "en": "A morning in Solomon's house"
+   "he": "סדר היום בבית שלמה",
+   "en": "A day in Solomon's house"
   },
   "start": 1,
-  "length": 542,
+  "length": 1074,
+  "loops": [
+   {
+    "entity": "loop-ambient-0",
+    "hours": [
+     0,
+     24
+    ]
+   },
+   {
+    "entity": "loop-birds-1",
+    "hours": [
+     5.2,
+     18.2
+    ]
+   },
+   {
+    "entity": "loop-fire-2",
+    "hours": [
+     0,
+     24
+    ]
+   },
+   {
+    "entity": "loop-crowd-3",
+    "hours": [
+     6.5,
+     17.8
+    ]
+   }
+  ],
   "steps": [
    {
     "id": "gates",
@@ -8827,7 +8857,7 @@
     "note": "The order and the people's places are our arrangement; these books give no timetable.",
     "hour": 5.5,
     "t0": 0,
-    "t1": 75,
+    "t1": 101,
     "sources": [
      {
       "ref": "I Chronicles 9:27",
@@ -8867,8 +8897,8 @@
     "narration": "A lamb for the morning burnt offering is slaughtered north of the altar. Priests receive its blood in a basin and dash it round about on the altar, then skin and cut up the offering on the tables. What is to be burned is washed in the lavers on their wheeled stands, which Solomon made for this.",
     "note": "The tables and rings north of the altar follow the later Temple; nothing describes Solomon's.",
     "hour": 6,
-    "t0": 75,
-    "t1": 173,
+    "t0": 101,
+    "t1": 199,
     "sources": [
      {
       "ref": "Leviticus 1:11",
@@ -8902,8 +8932,8 @@
     "narration": "Inside the house one priest dresses the lamps of Moses' menorah and another puts sweet incense on the golden altar before the curtain, as is done every morning. Solomon made ten lampstands and ten tables, five on the right and five on the left; the Sages hold that only the menorah of Moses was lit and only his table was set with bread.",
     "note": "Menachot 99a: Rabbi Elazar ben Shammua holds instead that all ten lampstands were lit and all the tables set.",
     "hour": 6.5,
-    "t0": 173,
-    "t1": 221,
+    "t0": 199,
+    "t1": 247,
     "sources": [
      {
       "ref": "Exodus 30:7",
@@ -8954,8 +8984,8 @@
     },
     "narration": "Bread stands always on the table before the Lord. The loaves are set out each Sabbath and stay the whole week; on an ordinary morning like this one a priest only tends the tables, and the old loaves are eaten by the priests when the new are laid.",
     "hour": 6.5,
-    "t0": 221,
-    "t1": 274,
+    "t0": 247,
+    "t1": 300,
     "sources": [
      {
       "ref": "Leviticus 24:8",
@@ -8988,8 +9018,8 @@
     "narration": "The offering goes up on the fire with its flour and wine, and as it begins to burn the song of the Lord begins with it. The priests blow trumpets, the Levites in fine linen stand east of the altar with cymbals, harps and lyres, and all the people bow down until the offering is finished.",
     "note": "The verses describe Hizkiyahu's rededication and Solomon's; that every morning was like this, and how many sang, is our reading.",
     "hour": 7,
-    "t0": 274,
-    "t1": 364,
+    "t0": 300,
+    "t1": 390,
     "sources": [
      {
       "ref": "II Chronicles 29:27",
@@ -9023,8 +9053,8 @@
     "narration": "The priests stand on the steps of the porch, lift their hands and bless the people in the words given to Aharon and his sons: may the Lord bless you and keep you, make his face shine upon you, and give you peace.",
     "note": "Where the priests stood to bless in the First Temple is not stated; the steps follow the later practice.",
     "hour": 7.5,
-    "t0": 364,
-    "t1": 422,
+    "t0": 390,
+    "t1": 448,
     "sources": [
      {
       "ref": "Numbers 6:23",
@@ -9050,8 +9080,8 @@
     },
     "narration": "Now the people bring their own offerings. Each leads his animal to the gate, lays his hand on it, and the priests take it in to the altar: burnt offerings, peace offerings and thank offerings. Priests keep the fire, carry wood and dash the blood, while the Levites go to and fro between the store chambers and the court.",
     "hour": 9,
-    "t0": 422,
-    "t1": 462,
+    "t0": 448,
+    "t1": 488,
     "sources": [
      {
       "ref": "II Chronicles 29:31",
@@ -9083,9 +9113,9 @@
      "en": "The offerings are eaten"
     },
     "narration": "Those who brought a peace offering eat its meat with their households, rejoicing before the Lord. At Yoshiyahu's Passover the holy offerings were boiled in pots and cauldrons and carried to the people; here the pots are on the fires in the great court and families sit down together round them.",
-    "hour": 9,
-    "t0": 462,
-    "t1": 502,
+    "hour": 11,
+    "t0": 488,
+    "t1": 528,
     "sources": [
      {
       "ref": "II Chronicles 35:13",
@@ -9117,9 +9147,9 @@
      "en": "Praying toward the house"
     },
     "narration": "Solomon asked that whoever knows the plague of his own heart, and spreads out his hands toward this house, be heard in heaven. A man and a woman stand apart from the crowd and pray.",
-    "hour": 9,
-    "t0": 502,
-    "t1": 542,
+    "hour": 13,
+    "t0": 528,
+    "t1": 568,
     "sources": [
      {
       "ref": "I Kings 8:38",
@@ -9127,6 +9157,178 @@
       "url": "https://www.sefaria.org/I_Kings_8.38",
       "type": "tanakh",
       "quote": "וּפָרַ֥שׂ כַּפָּ֖יו אֶל־הַבַּ֥יִת הַזֶּֽה׃"
+     }
+    ]
+   },
+   {
+    "id": "evening-lamb",
+    "name": {
+     "he": "בין הערבים",
+     "en": "The second lamb"
+    },
+    "narration": "The day turns toward evening, and a second lamb is brought. The Torah commands two for every day: one in the morning, and the other between the evenings. It is done as the first was: slaughtered north of the altar, its blood dashed round about, and its parts cut and washed. The singers and the trumpeters come back to their places.",
+    "note": "The Torah says only 'between the evenings'; the hour is the one the later Temple kept. The places are ours, as in the morning.",
+    "hour": 15,
+    "t0": 568,
+    "t1": 683,
+    "sources": [
+     {
+      "ref": "Numbers 28:8",
+      "title": "Numbers 28:8",
+      "url": "https://www.sefaria.org/Numbers.28.8",
+      "type": "tanakh"
+     },
+     {
+      "ref": "II Kings 16:15",
+      "title": "II Kings 16:15",
+      "url": "https://www.sefaria.org/II_Kings.16.15",
+      "type": "tanakh",
+      "quote": "עֹֽלַת־הַבֹּ֩קֶר֩ וְאֶת־מִנְחַ֨ת הָעֶ֜רֶב"
+     }
+    ]
+   },
+   {
+    "id": "evening-offering",
+    "name": {
+     "he": "עולת הערב",
+     "en": "The evening song"
+    },
+    "narration": "The lamb goes up on the fire with its flour and its wine, as in the morning. The Levites were appointed to stand every morning to thank and praise the Lord, and so in the evening; so the harps, the lyres and the voices are heard a second time.",
+    "note": "That trumpets were blown over the evening offering as over the morning one is our reading.",
+    "hour": 16,
+    "t0": 683,
+    "t1": 788,
+    "sources": [
+     {
+      "ref": "I Chronicles 23:30",
+      "title": "I Chronicles 23:30",
+      "url": "https://www.sefaria.org/I_Chronicles_23.30",
+      "type": "tanakh"
+     },
+     {
+      "ref": "Numbers 28:8",
+      "title": "Numbers 28:8",
+      "url": "https://www.sefaria.org/Numbers.28.8",
+      "type": "tanakh"
+     },
+     {
+      "ref": "II Chronicles 13:11",
+      "title": "II Chronicles 13:11",
+      "url": "https://www.sefaria.org/II_Chronicles_13.11",
+      "type": "tanakh",
+      "quote": "עֹל֣וֹת בַּבֹּֽקֶר־בַּבֹּ֣קֶר וּבָעֶֽרֶב־בָּעֶ֣רֶב"
+     }
+    ]
+   },
+   {
+    "id": "evening-lamps",
+    "name": {
+     "he": "נרות וקטורת לערב",
+     "en": "Lamps and incense for the evening"
+    },
+    "narration": "As the light goes, a priest lights the lamps in the house to burn from evening, and another burns sweet incense on the golden altar with them. A king of Judah counted these among the things his people kept: burnt offerings every morning and every evening, sweet incense, and the golden menorah with its lamps to burn every evening.",
+    "hour": 16.6,
+    "t0": 788,
+    "t1": 864,
+    "sources": [
+     {
+      "ref": "Exodus 30:8",
+      "title": "Exodus 30:8",
+      "url": "https://www.sefaria.org/Exodus.30.8",
+      "type": "tanakh"
+     },
+     {
+      "ref": "II Chronicles 13:11",
+      "title": "II Chronicles 13:11",
+      "url": "https://www.sefaria.org/II_Chronicles_13.11",
+      "type": "tanakh",
+      "quote": "וּמְנוֹרַ֨ת הַזָּהָ֤ב וְנֵרֹתֶ֙יהָ֙ לְבָעֵר֙ בָּעֶ֣רֶב בָּעֶ֔רֶב"
+     }
+    ]
+   },
+   {
+    "id": "going-home",
+    "name": {
+     "he": "הלינו סביבות הבית",
+     "en": "The gatekeepers stay"
+    },
+    "narration": "The people go home, and the priests go to their chambers. The gatekeepers do not leave. They spend the night around the house of God, because its watch is theirs, and they hold the key that opens it, morning by morning.",
+    "note": "Where each gatekeeper stood at night is not told; here they stay at the gates.",
+    "hour": 17.2,
+    "t0": 864,
+    "t1": 949,
+    "sources": [
+     {
+      "ref": "I Chronicles 9:27",
+      "title": "I Chronicles 9:27",
+      "url": "https://www.sefaria.org/I_Chronicles_9.27",
+      "type": "tanakh"
+     },
+     {
+      "ref": "I Chronicles 26:12",
+      "title": "I Chronicles 26:12",
+      "url": "https://www.sefaria.org/I_Chronicles.26.12",
+      "type": "tanakh"
+     }
+    ]
+   },
+   {
+    "id": "night",
+    "name": {
+     "he": "העומדים בבית ה׳ בלילות",
+     "en": "Those who stand in the house at night"
+    },
+    "narration": "It is night, and the house is not empty. A psalm calls on the servants of the Lord who stand in the house of the Lord by night to bless him; and the singers, it is written, were at their work day and night. On the altar the evening offering is still burning.",
+    "note": "How many stood at night, and where, is not told.",
+    "hour": 20.5,
+    "t0": 949,
+    "t1": 1014,
+    "sources": [
+     {
+      "ref": "Psalms 134:1",
+      "title": "Psalms 134:1",
+      "url": "https://www.sefaria.org/Psalms.134.1",
+      "type": "tanakh"
+     },
+     {
+      "ref": "I Chronicles 9:33",
+      "title": "I Chronicles 9:33",
+      "url": "https://www.sefaria.org/I_Chronicles.9.33",
+      "type": "tanakh",
+      "quote": "יוֹמָ֥ם וָלַ֛יְלָה עֲלֵיהֶ֖ם בַּמְּלָאכָֽה"
+     }
+    ]
+   },
+   {
+    "id": "before-dawn",
+    "name": {
+     "he": "כל הלילה עד הבקר",
+     "en": "All night until the morning"
+    },
+    "narration": "The offering lies on its hearth on the altar all night until the morning, and the fire is kept burning there. A fire shall burn on the altar always; it shall not go out. Two priests watch it until the gates are opened and the wood for a new day is carried up.",
+    "note": "That two priests watched it is our picture.",
+    "hour": 27.5,
+    "t0": 1014,
+    "t1": 1074,
+    "sources": [
+     {
+      "ref": "Leviticus 6:2",
+      "title": "Leviticus 6:2",
+      "url": "https://www.sefaria.org/Leviticus.6.2",
+      "type": "tanakh"
+     },
+     {
+      "ref": "Leviticus 6:6",
+      "title": "Leviticus 6:6",
+      "url": "https://www.sefaria.org/Leviticus.6.6",
+      "type": "tanakh"
+     },
+     {
+      "ref": "Leviticus 6:5",
+      "title": "Leviticus 6:5",
+      "url": "https://www.sefaria.org/Leviticus_6.5",
+      "type": "tanakh",
+      "quote": "עֵצִ֖ים בַּבֹּ֣קֶר בַּבֹּ֑קֶר"
      }
     ]
    }
@@ -14294,7 +14496,7 @@
       "unit": "amah",
       "base": 4.800000000000001,
       "evidence": "extrapolation",
-      "note": "Drawn only.",
+      "note": "How far the ground lies below the courts' paving; drawn only.",
       "derived": false,
       "sources": []
      },

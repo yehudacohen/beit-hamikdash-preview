@@ -6276,10 +6276,40 @@
  "service": {
   "name": {
    "he": "שבת בבית יחזקאל",
-   "en": "A Sabbath morning in Yechezkel's Temple"
+   "en": "A Sabbath in Yechezkel's Temple"
   },
   "start": 4,
-  "length": 850,
+  "length": 1070,
+  "loops": [
+   {
+    "entity": "loop-ambient-0",
+    "hours": [
+     0,
+     24
+    ]
+   },
+   {
+    "entity": "loop-birds-1",
+    "hours": [
+     5.2,
+     18.2
+    ]
+   },
+   {
+    "entity": "loop-fire-2",
+    "hours": [
+     0,
+     24
+    ]
+   },
+   {
+    "entity": "loop-fire-3",
+    "hours": [
+     0,
+     24
+    ]
+   }
+  ],
   "steps": [
    {
     "id": "keepers",
@@ -6736,6 +6766,107 @@
       "url": "https://www.sefaria.org/Ezekiel_47.7",
       "type": "tanakh",
       "quote": "אל שפת הנחל עץ רב מאד מזה ומזה"
+     }
+    ]
+   },
+   {
+    "id": "afternoon",
+    "name": {
+     "he": "אין כאן תמיד של בין הערבים",
+     "en": "An afternoon without a second lamb"
+    },
+    "narration": "The Torah commands two lambs each day, one in the morning and one between the evenings. Yechezkel speaks only of the morning: morning by morning they shall prepare the lamb, the meal offering and the oil. He says nothing of the afternoon, so nothing is brought here. The fire is tended, and the people are still in the courts.",
+    "note": "That the prophet does not mention an afternoon lamb need not mean there is none; we add nothing he does not say. Tending the fire is our picture.",
+    "hour": 14.5,
+    "t0": 850,
+    "t1": 910,
+    "sources": [
+     {
+      "ref": "Ezekiel 46:15",
+      "title": "Ezekiel 46:15",
+      "url": "https://www.sefaria.org/Ezekiel.46.15",
+      "type": "tanakh",
+      "quote": "בַּבֹּ֣קֶר בַּבֹּ֑קֶר עוֹלַ֖ת תָּמִֽיד"
+     },
+     {
+      "ref": "Numbers 28:8",
+      "title": "Numbers 28:8",
+      "url": "https://www.sefaria.org/Numbers.28.8",
+      "type": "tanakh"
+     }
+    ]
+   },
+   {
+    "id": "gate-shut",
+    "name": {
+     "he": "לא יסגר עד הערב",
+     "en": "The gate is shut at evening"
+    },
+    "narration": "The inner east gate, opened for the Sabbath, is not shut until the evening. Now it is evening. The people go out, each by the gate opposite the one they came in by, and the priests lay the linen they served in back in the holy chambers before they go out to the people.",
+    "note": "The verse about the two gates speaks of the appointed times; we follow it on the Sabbath too.",
+    "hour": 18,
+    "t0": 910,
+    "t1": 995,
+    "sources": [
+     {
+      "ref": "Ezekiel 46:2",
+      "title": "Ezekiel 46:2",
+      "url": "https://www.sefaria.org/Ezekiel_46.2",
+      "type": "tanakh",
+      "quote": "והשער לא יסגר עד הערב"
+     },
+     {
+      "ref": "Ezekiel 46:9",
+      "title": "Ezekiel 46:9",
+      "url": "https://www.sefaria.org/Ezekiel_46.9",
+      "type": "tanakh",
+      "quote": "הבא דרך שער צפון להשתחות יצא דרך שער נגב"
+     },
+     {
+      "ref": "Ezekiel 42:14",
+      "title": "Ezekiel 42:14",
+      "url": "https://www.sefaria.org/Ezekiel_42.14",
+      "type": "tanakh",
+      "quote": "ושם יניחו בגדיהם אשר ישרתו בהן"
+     }
+    ]
+   },
+   {
+    "id": "night",
+    "name": {
+     "he": "שמרי משמרת הבית",
+     "en": "The charge of the house at night"
+    },
+    "narration": "Yechezkel does not describe the night. He does say that the house and the altar have priests who keep their charge, with chambers of their own by the inner gates, and that Levites are set over the gates. Here they stay when everyone else has gone, and the water still runs out from under the threshold.",
+    "note": "That they stay by night is our reading.",
+    "hour": 21,
+    "t0": 995,
+    "t1": 1070,
+    "sources": [
+     {
+      "ref": "Ezekiel 44:14",
+      "title": "Ezekiel 44:14",
+      "url": "https://www.sefaria.org/Ezekiel_44.14",
+      "type": "tanakh",
+      "quote": "ונתתי אותם שמרי משמרת הבית"
+     },
+     {
+      "ref": "Ezekiel 40:45",
+      "title": "Ezekiel 40:45",
+      "url": "https://www.sefaria.org/Ezekiel_40.45",
+      "type": "tanakh"
+     },
+     {
+      "ref": "Ezekiel 40:46",
+      "title": "Ezekiel 40:46",
+      "url": "https://www.sefaria.org/Ezekiel_40.46",
+      "type": "tanakh"
+     },
+     {
+      "ref": "Ezekiel 44:11",
+      "title": "Ezekiel 44:11",
+      "url": "https://www.sefaria.org/Ezekiel_44.11",
+      "type": "tanakh"
      }
     ]
    }
@@ -11541,6 +11672,16 @@
       "base": 96,
       "evidence": "extrapolation",
       "note": "As above.",
+      "derived": false,
+      "sources": []
+     },
+     {
+      "name": "lamp",
+      "value": 4.4,
+      "unit": "amah",
+      "base": 105.60000000000001,
+      "evidence": "extrapolation",
+      "note": "Light to dress by before sunrise; no lamp is named.",
       "derived": false,
       "sources": []
      }
